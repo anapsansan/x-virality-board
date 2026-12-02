@@ -1706,6 +1706,50 @@
           "best_url": "https://x.com/AQUELECARA/status/2127298673940037659"
         }
       }
+    },
+    "2026-12-01": {
+      "accounts": {
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 9,
+          "best": 3908886,
+          "total": 10242300,
+          "best_url": "https://x.com/marioliveirain/status/2127773443961876698"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 30,
+          "best": 489497,
+          "total": 1985988,
+          "best_url": "https://x.com/poptime/status/2127781012864372824"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 60,
+          "best": 214822,
+          "total": 3401142,
+          "best_url": "https://x.com/choquei/status/2127900299444588886"
+        },
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 2,
+          "best": 49404,
+          "total": 56333,
+          "best_url": "https://x.com/AQUELECARA/status/2127678246678397367"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 1,
+          "best": 42027,
+          "total": 42027,
+          "best_url": "https://x.com/nickfloats/status/2127906640082948231"
+        }
+      }
     }
   }
 }
