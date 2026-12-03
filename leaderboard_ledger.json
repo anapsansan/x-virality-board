@@ -1750,6 +1750,74 @@
           "best_url": "https://x.com/nickfloats/status/2127906640082948231"
         }
       }
+    },
+    "2026-12-02": {
+      "accounts": {
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 6,
+          "best": 2691699,
+          "total": 3016820,
+          "best_url": "https://x.com/AQUELECARA/status/2128018707939209417"
+        },
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 11,
+          "best": 2104569,
+          "total": 5286825,
+          "best_url": "https://x.com/marioliveirain/status/2128151002767597891"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 61,
+          "best": 344294,
+          "total": 3989922,
+          "best_url": "https://x.com/choquei/status/2128100032347848832"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 21,
+          "best": 340454,
+          "total": 1290912,
+          "best_url": "https://x.com/poptime/status/2128078176492654937"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 2,
+          "best": 65758,
+          "total": 100026,
+          "best_url": "https://x.com/naosalvo/status/2128305135201767855"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 2,
+          "best": 42181,
+          "total": 74992,
+          "best_url": "https://x.com/camalkov/status/2128179996736815188"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 2,
+          "best": 16929,
+          "total": 24952,
+          "best_url": "https://x.com/nickfloats/status/2128244609851543844"
+        },
+        "felpscrypto": {
+          "handle": "@FelpsCrypto",
+          "name": "FELPS",
+          "hits": 1,
+          "best": 12437,
+          "total": 12437,
+          "best_url": "https://x.com/FelpsCrypto/status/2128226609798799803"
+        }
+      }
     }
   }
 }
