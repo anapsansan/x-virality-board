@@ -2110,6 +2110,50 @@
           "best_url": "https://x.com/camalkov/status/2130072021354627498"
         }
       }
+    },
+    "2026-12-08": {
+      "accounts": {
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 7,
+          "best": 7067410,
+          "total": 9390025,
+          "best_url": "https://x.com/marioliveirain/status/2130352565812371785"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 56,
+          "best": 3661728,
+          "total": 13732444,
+          "best_url": "https://x.com/choquei/status/2130349790139727895"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 17,
+          "best": 1131771,
+          "total": 5466190,
+          "best_url": "https://x.com/poptime/status/2130276220780560397"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 528876,
+          "total": 528876,
+          "best_url": "https://x.com/naosalvo/status/2130394037085778139"
+        },
+        "felpscrypto": {
+          "handle": "@FelpsCrypto",
+          "name": "FELPS",
+          "hits": 2,
+          "best": 60237,
+          "total": 76185,
+          "best_url": "https://x.com/FelpsCrypto/status/2130275663022031305"
+        }
+      }
     }
   }
 }
