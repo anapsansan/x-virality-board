@@ -2154,6 +2154,58 @@
           "best_url": "https://x.com/FelpsCrypto/status/2130275663022031305"
         }
       }
+    },
+    "2026-12-09": {
+      "accounts": {
+        "felpscrypto": {
+          "handle": "@FelpsCrypto",
+          "name": "FELPS",
+          "hits": 8,
+          "best": 6545672,
+          "total": 6612774,
+          "best_url": "https://x.com/FelpsCrypto/status/2130612003865509999"
+        },
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 13,
+          "best": 2528503,
+          "total": 6876057,
+          "best_url": "https://x.com/marioliveirain/status/2130726594079539351"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 54,
+          "best": 1008569,
+          "total": 10176000,
+          "best_url": "https://x.com/choquei/status/2130743588925387259"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 31,
+          "best": 965126,
+          "total": 6540270,
+          "best_url": "https://x.com/poptime/status/2130643859587887424"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 2,
+          "best": 85559,
+          "total": 123987,
+          "best_url": "https://x.com/naosalvo/status/2130704373135114641"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 5,
+          "best": 16466,
+          "total": 57730,
+          "best_url": "https://x.com/nickfloats/status/2130766976394113113"
+        }
+      }
     }
   }
 }
