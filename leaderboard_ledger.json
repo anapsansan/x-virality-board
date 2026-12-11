@@ -2206,6 +2206,74 @@
           "best_url": "https://x.com/nickfloats/status/2130766976394113113"
         }
       }
+    },
+    "2026-12-10": {
+      "accounts": {
+        "felpscrypto": {
+          "handle": "@FelpsCrypto",
+          "name": "FELPS",
+          "hits": 3,
+          "best": 1869466,
+          "total": 1906164,
+          "best_url": "https://x.com/FelpsCrypto/status/2131045805289050374"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 23,
+          "best": 1345734,
+          "total": 4084742,
+          "best_url": "https://x.com/poptime/status/2131155217920274433"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 52,
+          "best": 1093433,
+          "total": 6683153,
+          "best_url": "https://x.com/choquei/status/2131048392008896516"
+        },
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 12,
+          "best": 303422,
+          "total": 981255,
+          "best_url": "https://x.com/marioliveirain/status/2131101361135882248"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 1,
+          "best": 56384,
+          "total": 56384,
+          "best_url": "https://x.com/camalkov/status/2131051013377315197"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 55606,
+          "total": 55606,
+          "best_url": "https://x.com/naosalvo/status/2131069414464176599"
+        },
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 3,
+          "best": 34955,
+          "total": 64647,
+          "best_url": "https://x.com/AQUELECARA/status/2131015886815256686"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 1,
+          "best": 13487,
+          "total": 13487,
+          "best_url": "https://x.com/nickfloats/status/2130992205242433584"
+        }
+      }
     }
   }
 }
