@@ -2326,6 +2326,58 @@
           "best_url": "https://x.com/FelpsCrypto/status/2131402651250147691"
         }
       }
+    },
+    "2026-12-12": {
+      "accounts": {
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 46,
+          "best": 5129211,
+          "total": 14190125,
+          "best_url": "https://x.com/choquei/status/2131875962794967371"
+        },
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 9,
+          "best": 684636,
+          "total": 821692,
+          "best_url": "https://x.com/marioliveirain/status/2131746038352396684"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 23,
+          "best": 598404,
+          "total": 2982486,
+          "best_url": "https://x.com/poptime/status/2131856627795943518"
+        },
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 1,
+          "best": 75545,
+          "total": 75545,
+          "best_url": "https://x.com/AQUELECARA/status/2131742739406664110"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 1,
+          "best": 61711,
+          "total": 61711,
+          "best_url": "https://x.com/camalkov/status/2131872823664930912"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 43498,
+          "total": 43498,
+          "best_url": "https://x.com/naosalvo/status/2131663758233940184"
+        }
+      }
     }
   }
 }
