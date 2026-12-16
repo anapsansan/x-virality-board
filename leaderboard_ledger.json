@@ -2490,6 +2490,74 @@
           "best_url": "https://x.com/camalkov/status/2132484278323749020"
         }
       }
+    },
+    "2026-12-15": {
+      "accounts": {
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 2,
+          "best": 11127117,
+          "total": 11154980,
+          "best_url": "https://x.com/marioliveirain/status/2132977755000353142"
+        },
+        "felpscrypto": {
+          "handle": "@FelpsCrypto",
+          "name": "FELPS",
+          "hits": 3,
+          "best": 7258568,
+          "total": 7660166,
+          "best_url": "https://x.com/FelpsCrypto/status/2132813503438237990"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 32,
+          "best": 1083483,
+          "total": 5168337,
+          "best_url": "https://x.com/poptime/status/2132801540452954510"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 40,
+          "best": 944525,
+          "total": 7060172,
+          "best_url": "https://x.com/choquei/status/2132961834651332923"
+        },
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 5,
+          "best": 332862,
+          "total": 555644,
+          "best_url": "https://x.com/AQUELECARA/status/2132995811759759424"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 1,
+          "best": 118140,
+          "total": 118140,
+          "best_url": "https://x.com/camalkov/status/2132850211508613407"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 34790,
+          "total": 34790,
+          "best_url": "https://x.com/naosalvo/status/2132936113291510108"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 1,
+          "best": 6424,
+          "total": 6424,
+          "best_url": "https://x.com/nickfloats/status/2132960922335658134"
+        }
+      }
     }
   }
 }
