@@ -2662,6 +2662,34 @@
           "best_url": "https://x.com/nickfloats/status/2133971006813569070"
         }
       }
+    },
+    "2026-12-19": {
+      "accounts": {
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 19,
+          "best": 5315139,
+          "total": 10414100,
+          "best_url": "https://x.com/poptime/status/2134283113027285238"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 46,
+          "best": 1417856,
+          "total": 10715488,
+          "best_url": "https://x.com/choquei/status/2134354535665529333"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 39937,
+          "total": 39937,
+          "best_url": "https://x.com/naosalvo/status/2134139447700541848"
+        }
+      }
     }
   }
 }
