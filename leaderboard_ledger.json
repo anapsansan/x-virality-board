@@ -2690,6 +2690,42 @@
           "best_url": "https://x.com/naosalvo/status/2134139447700541848"
         }
       }
+    },
+    "2026-12-20": {
+      "accounts": {
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 46,
+          "best": 1585581,
+          "total": 10909022,
+          "best_url": "https://x.com/choquei/status/2134720821604364481"
+        },
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 21,
+          "best": 1074980,
+          "total": 4331889,
+          "best_url": "https://x.com/poptime/status/2134695326921474436"
+        },
+        "naosalvo": {
+          "handle": "@naosalvo",
+          "name": "🔥💾 Cid Cidoso",
+          "hits": 1,
+          "best": 113329,
+          "total": 113329,
+          "best_url": "https://x.com/naosalvo/status/2134646572587823218"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 1,
+          "best": 10418,
+          "total": 10418,
+          "best_url": "https://x.com/camalkov/status/2134794103690821866"
+        }
+      }
     }
   }
 }
