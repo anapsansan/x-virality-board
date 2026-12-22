@@ -2726,6 +2726,58 @@
           "best_url": "https://x.com/camalkov/status/2134794103690821866"
         }
       }
+    },
+    "2026-12-21": {
+      "accounts": {
+        "poptime": {
+          "handle": "@poptime",
+          "name": "POPTime",
+          "hits": 22,
+          "best": 1741815,
+          "total": 4401623,
+          "best_url": "https://x.com/poptime/status/2135004298069389380"
+        },
+        "choquei": {
+          "handle": "@choquei",
+          "name": "CHOQUEI",
+          "hits": 49,
+          "best": 1691967,
+          "total": 9793730,
+          "best_url": "https://x.com/choquei/status/2134981394426474781"
+        },
+        "camalkov": {
+          "handle": "@camalkov",
+          "name": "𝙈𝙖𝙡𝙠𝙤𝙫ᶜʳᶠ🖤✨",
+          "hits": 1,
+          "best": 17499,
+          "total": 17499,
+          "best_url": "https://x.com/camalkov/status/2135031171490717824"
+        },
+        "nickfloats": {
+          "handle": "@nickfloats",
+          "name": "Nick St. Pierre",
+          "hits": 1,
+          "best": 13289,
+          "total": 13289,
+          "best_url": "https://x.com/nickfloats/status/2135043237085917502"
+        },
+        "marioliveirain": {
+          "handle": "@marioliveirain",
+          "name": "Mariana Oliveira",
+          "hits": 1,
+          "best": 11236,
+          "total": 11236,
+          "best_url": "https://x.com/marioliveirain/status/2135072132069573004"
+        },
+        "aquelecara": {
+          "handle": "@AQUELECARA",
+          "name": "E daí? Lamento. Quer que eu faça o quê?",
+          "hits": 1,
+          "best": 6552,
+          "total": 6552,
+          "best_url": "https://x.com/AQUELECARA/status/2135084049173745987"
+        }
+      }
     }
   }
 }
